@@ -1,0 +1,30 @@
+{
+  "slug": "old-fashioned-pineapple-brown-sugar-glazed-ham",
+  "title": "Old-Fashioned Pineapple & Brown Sugar Glazed Ham",
+  "publishAt": "2027-03-26T06:00:00",
+  "categories": ["Dinner", "Ham", "Easter", "Spring"],
+  "description": "A nostalgic Easter Sunday centerpiece, shared on Good Friday so families can prepare for the holiday.",
+  "card": "old-fashioned-pineapple-brown-sugar-glazed-ham.png",
+  "ingredients": [
+    "1 (8–10 lb) fully cooked bone-in ham (spiral-cut or whole)",
+    "1 (20 oz) can pineapple rings (reserve ½ cup juice)",
+    "½ cup brown sugar, packed",
+    "¼ cup honey",
+    "¼ cup Dijon mustard (or yellow mustard)",
+    "2 tbsp unsalted butter, melted",
+    "½ tsp ground cinnamon",
+    "¼ tsp ground cloves",
+    "Maraschino cherries (for garnish)"
+  ],
+  "instructions": [
+    {"name": "Preheat", "text": "Preheat oven to 325°F."},
+    {"name": "Score", "text": "If needed, score the ham’s surface in a diamond pattern (about ¼-inch deep)."},
+    {"name": "Make the glaze", "text": "In a medium bowl, whisk together the brown sugar, honey, Dijon, melted butter, pineapple juice, cinnamon, and cloves until smooth."},
+    {"name": "Glaze", "text": "Place the ham in a roasting pan, cut side down. Brush generously with half of the glaze."},
+    {"name": "Add pineapple and cherries", "text": "Arrange pineapple rings on the ham, securing each with a whole clove. Add a maraschino cherry to the center of each ring."},
+    {"name": "Bake", "text": "Cover loosely with foil and bake for 1½ to 2 hours (about 15 minutes per pound), basting with the remaining glaze every 30 minutes."},
+    {"name": "Caramelize", "text": "Remove the foil during the last 20–30 minutes to let the glaze caramelize and the ham turn glossy."},
+    {"name": "Rest", "text": "Rest for 15 minutes before slicing and serving."}
+  ],
+  "servingSuggestions": ["Pair with scalloped potatoes, green beans, and a fresh spring salad."]
+}
