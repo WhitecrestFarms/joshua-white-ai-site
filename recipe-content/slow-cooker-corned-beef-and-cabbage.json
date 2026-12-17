@@ -1,0 +1,30 @@
+{
+  "slug": "slow-cooker-corned-beef-and-cabbage",
+  "title": "Slow Cooker Corned Beef & Cabbage",
+  "publishAt": "2027-03-12T06:00:00",
+  "categories": ["Dinner", "Slow Cooker", "St. Patrick’s Day"],
+  "description": "Just in time for St. Patrick’s Day.",
+  "card": "slow-cooker-corned-beef-and-cabbage.png",
+  "ingredients": [
+    "3–4 lb corned beef brisket (with seasoning packet)",
+    "4 cups beef broth (or water)",
+    "1 large onion, quartered",
+    "4 cloves garlic, smashed",
+    "2 bay leaves",
+    "1 tsp black peppercorns (whole or cracked)",
+    "4–5 medium carrots, cut into large pieces",
+    "3–4 Yukon Gold or red potatoes, quartered",
+    "1 small head green cabbage, cut into wedges",
+    "Optional: 1 tsp mustard seeds or ½ tsp crushed red pepper flakes"
+  ],
+  "instructions": [
+    {"name": "Season the beef", "text": "Place the corned beef in the slow cooker and sprinkle with the seasoning packet."},
+    {"name": "Add broth and aromatics", "text": "Add beef broth, onion, garlic, bay leaves, and peppercorns."},
+    {"name": "Cook the beef", "text": "Cover and cook on LOW for 8–10 hours (or on HIGH for 4–5 hours), until the beef is tender."},
+    {"name": "Add carrots and potatoes", "text": "Add the carrots and potatoes. Cover and cook for an additional 2–3 hours on LOW (or 1–1½ hours on HIGH) until fork-tender."},
+    {"name": "Add cabbage", "text": "Add the cabbage wedges, cover, and cook for 30–45 minutes, until the cabbage is tender but not mushy."},
+    {"name": "Rest and slice", "text": "Remove the corned beef and let it rest for 10 minutes, then slice against the grain."},
+    {"name": "Serve", "text": "Serve with the vegetables and a ladle of the cooking broth."}
+  ],
+  "servingSuggestions": ["Pair with Irish soda bread or a warm, crusty loaf."]
+}
