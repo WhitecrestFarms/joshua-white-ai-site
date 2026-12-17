@@ -1,0 +1,30 @@
+{
+  "slug": "five-minute-apple-crisp",
+  "title": "5-Minute Apple Crisp",
+  "publishAt": "2027-02-26T06:00:00",
+  "categories": ["Desserts", "Apple", "Comfort Food"],
+  "description": "A quick homemade dessert.",
+  "card": "five-minute-apple-crisp.png",
+  "ingredients": [
+    "Apple Filling: 3 cups apples, peeled and sliced (about 3–4 medium, Granny Smith or Honeycrisp work well)",
+    "Apple Filling: 2 tbsp brown sugar",
+    "Apple Filling: 1 tbsp granulated sugar",
+    "Apple Filling: ½ tsp ground cinnamon",
+    "Apple Filling: ¼ tsp nutmeg (optional)",
+    "Apple Filling: 1 tsp lemon juice",
+    "Crisp Topping: ½ cup old-fashioned oats",
+    "Crisp Topping: ½ cup all-purpose flour",
+    "Crisp Topping: ½ cup brown sugar",
+    "Crisp Topping: ¼ tsp cinnamon",
+    "Crisp Topping: Pinch of salt",
+    "Crisp Topping: 4 tbsp butter, cold and cubed"
+  ],
+  "instructions": [
+    {"name": "Preheat", "text": "Preheat your oven to 375°F."},
+    {"name": "Make the filling", "text": "In a bowl, toss the sliced apples with brown sugar, granulated sugar, cinnamon, nutmeg, and lemon juice."},
+    {"name": "Make the topping", "text": "In a separate bowl, mix the oats, flour, brown sugar, cinnamon, and salt. Cut in the cold butter with a fork or your fingers until the mixture is crumbly."},
+    {"name": "Assemble", "text": "Transfer the apples to a small baking dish (8×8-inch or similar) and sprinkle the topping evenly over the top."},
+    {"name": "Bake", "text": "Bake for 20–25 minutes, until the topping is golden and the apples are tender."}
+  ],
+  "servingSuggestions": ["Top with a scoop of vanilla ice cream or a drizzle of caramel."]
+}
