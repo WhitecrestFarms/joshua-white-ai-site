@@ -1,0 +1,34 @@
+{
+  "slug": "beef-stew",
+  "title": "Homemade Beef Stew",
+  "publishAt": "2027-01-15T06:00:00",
+  "categories": ["Stews", "Dinner", "Seasonal", "Winter"],
+  "description": "A hearty, classic comfort meal — perfect for chilly New York & Pennsylvania days!",
+  "card": "beef-stew.png",
+  "ingredients": [
+    "2 lbs beef chuck, cut into 1½-inch cubes",
+    "2 tbsp olive oil",
+    "1 large yellow onion, chopped",
+    "3 cloves garlic, minced",
+    "4 cups beef broth (low sodium)",
+    "1 cup red wine (optional, adds depth)",
+    "4 large carrots, cut into chunks",
+    "3–4 russet or Yukon Gold potatoes, cubed",
+    "3 stalks celery, chopped",
+    "2 tbsp tomato paste",
+    "1 tsp dried thyme",
+    "1 tsp dried rosemary",
+    "2 bay leaves",
+    "Salt & pepper to taste"
+  ],
+  "instructions": [
+    {"name": "Season", "text": "Season the beef with salt and pepper."},
+    {"name": "Brown", "text": "In a large Dutch oven or pot, heat olive oil over medium-high heat. Brown the beef in batches, then remove and set aside."},
+    {"name": "Sauté", "text": "Add onion and cook for 3–4 minutes until softened. Stir in garlic and tomato paste; cook 1 minute."},
+    {"name": "Simmer", "text": "Return the beef to the pot and add beef broth, red wine (if using), thyme, rosemary and bay leaves. Bring to a boil, then reduce heat to a gentle simmer."},
+    {"name": "Cook the beef", "text": "Cover and cook for 1½–2 hours, until the beef is tender."},
+    {"name": "Add vegetables", "text": "Add carrots, celery and potatoes. Continue simmering for 30–45 minutes, until the vegetables are tender."},
+    {"name": "Finish", "text": "Remove bay leaves, taste and adjust seasoning. Serve hot, with crusty bread if desired!"}
+  ],
+  "servingSuggestions": ["Serve hot, with crusty bread if desired!"]
+}
