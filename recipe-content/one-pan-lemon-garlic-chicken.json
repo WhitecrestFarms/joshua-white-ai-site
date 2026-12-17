@@ -1,0 +1,33 @@
+{
+  "slug": "one-pan-lemon-garlic-chicken",
+  "title": "One-Pan Lemon Garlic Chicken",
+  "publishAt": "2027-03-19T06:00:00",
+  "categories": ["Dinner", "Chicken", "Spring", "One-Pan"],
+  "description": "With asparagus and roasted baby potatoes to welcome spring.",
+  "card": "one-pan-lemon-garlic-chicken.png",
+  "ingredients": [
+    "4 boneless, skinless chicken breasts (or thighs)",
+    "1½ lbs baby potatoes, halved (or quartered)",
+    "1 lb fresh asparagus, trimmed",
+    "4 cloves garlic, minced",
+    "2 tbsp olive oil",
+    "2 tbsp fresh lemon juice (zest of 1 lemon as well)",
+    "1 tsp Italian seasoning",
+    "1 tsp paprika",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "Optional: ¼ tsp red pepper flakes for a little heat",
+    "Fresh parsley, chopped (for garnish)"
+  ],
+  "instructions": [
+    {"name": "Preheat", "text": "Preheat oven to 400°F."},
+    {"name": "Mix the seasoning", "text": "In a large bowl, whisk together olive oil, lemon juice, lemon zest, garlic, Italian seasoning, paprika, salt, and pepper."},
+    {"name": "Coat", "text": "Add the chicken and potatoes to the bowl and toss until well coated."},
+    {"name": "Arrange", "text": "Arrange the chicken and potatoes on a large, rimmed baking sheet in a single layer."},
+    {"name": "Roast", "text": "Roast for 20 minutes."},
+    {"name": "Add asparagus", "text": "Remove the pan from the oven, add the asparagus, and toss lightly with the pan juices."},
+    {"name": "Finish roasting", "text": "Return to the oven for 8–10 more minutes, until the chicken reaches 165°F, the potatoes are tender, and the asparagus is crisp-tender."},
+    {"name": "Garnish", "text": "Garnish with fresh parsley and a little extra lemon zest before serving."}
+  ],
+  "servingSuggestions": ["Pair with a light spring salad or crusty bread."]
+}
