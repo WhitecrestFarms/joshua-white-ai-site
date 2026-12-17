@@ -1,0 +1,32 @@
+{
+  "slug": "marry-me-chicken",
+  "title": "Marry Me Chicken",
+  "publishAt": "2027-02-12T06:00:00",
+  "categories": ["Dinner", "Chicken", "Valentine’s Day"],
+  "description": "Creamy Parmesan and sun-dried tomato chicken, perfect for Valentine’s Day.",
+  "card": "marry-me-chicken.png",
+  "ingredients": [
+    "4 boneless, skinless chicken breasts (about 2 lbs)",
+    "Salt & black pepper, to taste",
+    "2 tbsp olive oil",
+    "3 cloves garlic, minced",
+    "1 tsp Italian seasoning",
+    "½ tsp red pepper flakes (optional, for a little heat)",
+    "½ cup sun-dried tomatoes, chopped (in oil or rehydrated)",
+    "1 cup heavy cream",
+    "½ cup chicken broth",
+    "¾ cup freshly grated Parmesan cheese",
+    "1 tsp Dijon mustard",
+    "Fresh basil, for garnish (optional)"
+  ],
+  "instructions": [
+    {"name": "Season", "text": "Season chicken breasts with salt and pepper on both sides."},
+    {"name": "Sear", "text": "In a large skillet, heat olive oil over medium-high heat. Sear the chicken for 4–5 minutes per side, until golden. Remove and set aside."},
+    {"name": "Cook the garlic", "text": "Reduce heat to medium and add garlic. Cook for 30 seconds, until fragrant."},
+    {"name": "Add tomatoes and seasonings", "text": "Stir in sun-dried tomatoes, Italian seasoning, and red pepper flakes (if using)."},
+    {"name": "Make the sauce", "text": "Pour in chicken broth and heavy cream, then whisk in Dijon mustard and Parmesan until smooth."},
+    {"name": "Simmer", "text": "Return the chicken to the skillet and spoon the sauce over the top. Simmer on low for 8–12 minutes, until the chicken is cooked through (internal temp 165°F)."},
+    {"name": "Garnish and serve", "text": "Garnish with fresh basil and extra Parmesan. Serve with pasta, mashed potatoes, or crusty bread."}
+  ],
+  "servingSuggestions": ["Garnish with fresh basil and extra Parmesan.", "Serve with pasta, mashed potatoes, or crusty bread."]
+}
