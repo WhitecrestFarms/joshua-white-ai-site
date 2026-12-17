@@ -1,0 +1,17 @@
+{
+  "slug": "butternut-squash-soup",
+  "title": "Homemade Butternut Squash Soup",
+  "publishAt": "2027-01-08T06:00:00",
+  "categories": ["Soups", "Seasonal", "Winter"],
+  "description": "A rich, velvety, from-scratch soup with roasted butternut squash, warm spices, and a touch of cream. Simple, cozy, and full of flavor!",
+  "card": "butternut-squash-soup.webp",
+  "ingredients": ["1 medium butternut squash (about 3–4 lb), peeled, seeded & cubed", "1 tbsp olive oil", "1 tbsp butter", "1 small yellow onion, diced", "2 cloves garlic, minced", "4 cups low-sodium chicken or vegetable broth", "½ cup heavy cream (or whole milk)", "½ tsp ground cinnamon", "¼ tsp nutmeg", "Salt and black pepper, to taste"],
+  "instructions": [
+    {"name": "Roast the squash", "text": "Toss cubed squash with olive oil, salt, and pepper. Roast at 400°F for 20–25 minutes, until tender and lightly caramelized."},
+    {"name": "Sauté", "text": "In a large pot, melt butter over medium heat. Add onion and cook 4–5 minutes until soft. Stir in garlic and cook 1 minute."},
+    {"name": "Simmer", "text": "Add roasted squash, broth, cinnamon, and nutmeg. Bring to a gentle boil, then simmer 10 minutes."},
+    {"name": "Blend", "text": "Use an immersion blender (or transfer to a blender) and puree until smooth and creamy."},
+    {"name": "Finish", "text": "Stir in heavy cream, taste, and adjust seasoning. Warm through and serve."}
+  ],
+  "servingSuggestions": ["Crusty artisan bread", "A simple green salad", "Roasted pumpkin seeds for crunch", "A drizzle of cream or maple syrup (optional)"]
+}
