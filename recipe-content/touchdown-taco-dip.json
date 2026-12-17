@@ -1,0 +1,28 @@
+{
+  "slug": "touchdown-taco-dip",
+  "title": "Touchdown Taco Dip",
+  "publishAt": "2027-01-22T06:00:00",
+  "categories": ["Appetizers", "Dips", "Game Day"],
+  "description": "A warm, cheesy, crowd-pleasing dip that’s a game-day (or any-day) winner!",
+  "card": "touchdown-taco-dip.png",
+  "ingredients": [
+    "1 lb ground beef (or ground turkey)",
+    "1 packet taco seasoning",
+    "1 (8 oz) block cream cheese, softened",
+    "1 cup sour cream",
+    "1 (10 oz) can diced tomatoes with green chiles (Rotel®), drained",
+    "1 cup salsa (your favorite)",
+    "2 cups shredded Mexican blend cheese (cheddar, Monterey Jack, etc.)",
+    "Optional toppings: Diced tomatoes, sliced green onions, black olives, jalapeños, shredded lettuce, extra cheese, or fresh cilantro."
+  ],
+  "instructions": [
+    {"name": "Preheat", "text": "Preheat oven to 375°F."},
+    {"name": "Brown the beef", "text": "In a large skillet, cook the ground beef over medium heat until browned. Drain excess fat, then stir in the taco seasoning and a splash of water (according to packet directions)."},
+    {"name": "Mix the base", "text": "In a mixing bowl, combine the softened cream cheese and sour cream until smooth."},
+    {"name": "Combine", "text": "Stir in the cooked beef, drained Rotel®, and salsa until well combined."},
+    {"name": "Assemble", "text": "Spread the mixture into a 9×13-inch (or similar) baking dish and top with shredded cheese."},
+    {"name": "Bake", "text": "Bake for 20–25 minutes, until hot and bubbly."},
+    {"name": "Serve", "text": "Garnish with your favorite toppings and serve warm with tortilla chips!"}
+  ],
+  "servingSuggestions": ["Garnish with your favorite toppings and serve warm with tortilla chips!"]
+}
