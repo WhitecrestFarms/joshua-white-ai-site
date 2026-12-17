@@ -1,0 +1,34 @@
+{
+  "slug": "homestyle-chicken-and-biscuits",
+  "title": "Homestyle Chicken & Biscuits",
+  "publishAt": "2027-01-29T06:00:00",
+  "categories": ["Dinner", "Comfort Food", "Winter"],
+  "description": "A comforting, creamy classic with tender chicken, vegetables, and fluffy biscuits.",
+  "card": "homestyle-chicken-and-biscuits.png",
+  "ingredients": [
+    "2 tbsp butter",
+    "1 small yellow onion, diced",
+    "2 cloves garlic, minced",
+    "⅓ cup all-purpose flour",
+    "3 cups chicken broth (low sodium)",
+    "1 cup whole milk (or half-and-half)",
+    "2–3 cups cooked chicken, shredded (rotisserie works great)",
+    "1½ cups frozen peas and carrots",
+    "½ cup frozen corn (optional)",
+    "1 tsp dried thyme",
+    "½ tsp dried rosemary",
+    "Salt & pepper to taste",
+    "1 (8-count) can refrigerated biscuits"
+  ],
+  "instructions": [
+    {"name": "Preheat", "text": "Preheat oven to 375°F."},
+    {"name": "Sauté", "text": "In a large, oven-safe skillet or Dutch oven, melt butter over medium heat. Add onion and cook for 3–4 minutes until softened. Stir in garlic and cook 30 seconds."},
+    {"name": "Make the roux", "text": "Sprinkle in flour and stir for 1 minute to create a roux."},
+    {"name": "Thicken", "text": "Slowly whisk in chicken broth, then milk, stirring until smooth and slightly thickened."},
+    {"name": "Add chicken and vegetables", "text": "Add shredded chicken, peas and carrots, corn (if using), thyme, rosemary, salt, and pepper. Stir to combine and bring to a gentle simmer."},
+    {"name": "Top with biscuits", "text": "Arrange the biscuits on top of the chicken mixture."},
+    {"name": "Bake", "text": "Bake for 18–22 minutes, until the biscuits are golden brown and the filling is bubbly."},
+    {"name": "Rest and serve", "text": "Let rest for 5 minutes and serve warm."}
+  ],
+  "servingSuggestions": ["Let rest for 5 minutes and serve warm."]
+}
