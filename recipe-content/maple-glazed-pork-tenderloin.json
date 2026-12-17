@@ -1,0 +1,31 @@
+{
+  "slug": "maple-glazed-pork-tenderloin",
+  "title": "Maple-Glazed Pork Tenderloin",
+  "publishAt": "2027-03-05T06:00:00",
+  "categories": ["Dinner", "Pork", "Seasonal", "Maple Season"],
+  "description": "Celebrate local maple season using McWhorter Maple Syrup (My Families). Contact me for some natural goodness.",
+  "card": "maple-glazed-pork-tenderloin.png",
+  "ingredients": [
+    "1½ lbs pork tenderloin (about 1–2 tenderloins)",
+    "2 tbsp olive oil",
+    "Salt & black pepper, to taste",
+    "3 cloves garlic, minced",
+    "1 tbsp Dijon mustard",
+    "¼ cup McWhorter Maple Syrup",
+    "2 tbsp soy sauce (or low-sodium)",
+    "1 tbsp apple cider vinegar",
+    "1 tsp fresh thyme (or ½ tsp dried)",
+    "½ tsp smoked paprika (optional, for depth)"
+  ],
+  "instructions": [
+    {"name": "Preheat", "text": "Preheat oven to 400°F."},
+    {"name": "Season", "text": "Pat the pork tenderloin dry and season with salt and pepper."},
+    {"name": "Sear", "text": "In a large oven-safe skillet, heat olive oil over medium-high heat. Sear the tenderloin on all sides (about 2–3 minutes per side) until golden brown."},
+    {"name": "Cook the garlic", "text": "Reduce heat to medium and add the garlic. Cook for 30 seconds until fragrant."},
+    {"name": "Make the glaze", "text": "In a small bowl, whisk together McWhorter Maple Syrup, Dijon mustard, soy sauce, apple cider vinegar, thyme, and smoked paprika (if using)."},
+    {"name": "Coat", "text": "Pour the maple glaze over the pork, turning to coat."},
+    {"name": "Roast", "text": "Transfer the skillet to the oven and roast for 15–20 minutes, or until the internal temperature reaches 145°F."},
+    {"name": "Rest and serve", "text": "Let rest for 5–10 minutes, then slice and drizzle with the pan glaze before serving."}
+  ],
+  "servingSuggestions": ["Pair with roasted vegetables, mashed potatoes, or a warm autumn salad."]
+}
