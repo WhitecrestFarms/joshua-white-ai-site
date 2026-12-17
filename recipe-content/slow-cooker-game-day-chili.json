@@ -1,0 +1,36 @@
+{
+  "slug": "slow-cooker-game-day-chili",
+  "title": "Slow Cooker Game Day Chili",
+  "publishAt": "2027-02-05T06:00:00",
+  "categories": ["Chili", "Dinner", "Slow Cooker", "Game Day"],
+  "description": "A hearty, crowd-pleasing chili that cooks low and slow for maximum flavor — perfect for game day!",
+  "card": "slow-cooker-game-day-chili.png",
+  "ingredients": [
+    "2 lbs ground beef",
+    "1 large yellow onion, diced",
+    "2–3 cloves garlic, minced",
+    "1 (28 oz) can crushed tomatoes",
+    "1 (15 oz) can diced tomatoes (with juices)",
+    "1 (15 oz) can kidney beans, drained and rinsed",
+    "1 (15 oz) can black beans, drained and rinsed",
+    "1 (15 oz) can chili beans (in sauce)",
+    "1 cup beef broth",
+    "2 tbsp chili powder",
+    "1 tbsp ground cumin",
+    "1 tbsp smoked paprika",
+    "1 tsp dried oregano",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp cayenne pepper (optional, for heat)"
+  ],
+  "instructions": [
+    {"name": "Brown the beef", "text": "In a large skillet, brown the ground beef over medium-high heat until no longer pink. Drain excess fat."},
+    {"name": "Add onion and garlic", "text": "Add the diced onion and cook for 3–4 minutes, until softened. Stir in the garlic and cook for 30 seconds."},
+    {"name": "Transfer", "text": "Transfer the beef mixture to a slow cooker."},
+    {"name": "Combine", "text": "Add crushed tomatoes, diced tomatoes, kidney beans, black beans, chili beans, beef broth, and all seasonings. Stir to combine."},
+    {"name": "Slow cook", "text": "Cover and cook on LOW for 6–8 hours or on HIGH for 3–4 hours, stirring once or twice if possible."},
+    {"name": "Season", "text": "Taste and adjust seasoning as needed."},
+    {"name": "Serve", "text": "Serve hot with your favorite toppings!"}
+  ],
+  "servingSuggestions": ["Serve hot with your favorite toppings!", "Topping Ideas: Shredded cheddar, sour cream, sliced jalapeños, diced red onion, green onions, tortilla chips, or cornbread."]
+}
